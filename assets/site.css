@@ -1,0 +1,11 @@
+@font-face{font-family:'Old Standard TT';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/old-standard-400.woff2) format('woff2')}
+@font-face{font-family:'Old Standard TT';font-weight:400;font-style:italic;font-display:swap;src:url(fonts/old-standard-400-italic.woff2) format('woff2')}
+@font-face{font-family:'Source Sans 3';font-weight:400;font-style:normal;font-display:swap;src:url(fonts/source-sans-400.woff2) format('woff2')}
+@font-face{font-family:'Source Sans 3';font-weight:600;font-style:normal;font-display:swap;src:url(fonts/source-sans-600.woff2) format('woff2')}
+body{margin:0}
+a{color:#0F3D5C}a:hover{color:#A8480B}
+a:focus-visible,button:focus-visible{outline:3px solid #EE7B30;outline-offset:4px}
+.shift{transition:transform .7s cubic-bezier(.2,.7,.2,1),fill .4s}
+@media (prefers-reduced-motion: reduce){.shift{transition:none}}
+.skip{position:absolute;left:-9999px;top:0;padding:14px 20px;background:#0F3D5C;color:#fff;font:600 18px 'Source Sans 3',sans-serif;z-index:9}
+.skip:focus{left:0}
